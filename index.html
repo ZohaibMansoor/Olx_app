@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OLX Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">OLX </div>
+    <div id="authSection">
+      <button id="signupBtn">Signup</button>
+      <button id="signinBtn">Signin</button>
+    </div>
+    <div id="profileSection" style="display:none;"></div>
+    <button id="sellBtn" disabled>+ SELL</button>
+  </nav>
+
+  <!-- Signup/Signin Modal -->
+  <div id="authModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2 id="modalTitle">Signup</h2>
+      <input type="text" id="nameInput" placeholder="Name" />
+      <input type="email" id="emailInput" placeholder="Email" />
+      <input type="password" id="passwordInput" placeholder="Password" />
+      <button id="authSubmit">Submit</button>
+    </div>
+  </div>
+
+  <!-- Sell Form Modal -->
+  <div id="sellModal" class="modal">
+    <div class="modal-content">
+      <span id="closeSell">&times;</span>
+      <h2>Post an Ad</h2>
+      <input type="text" id="titleInput" placeholder="Ad Title" required>
+      <input type="number" id="priceInput" placeholder="Price" required>
+      <textarea id="descInput" placeholder="Description" required></textarea>
+      <input type="url" id="imgInput" placeholder="Image URL" required>
+      <button id="postAdBtn">Post Ad</button>
+    </div>
+  </div>
+
+  <!-- Ads Section -->
+  <h2 class="heading">Fresh Recommendations</h2>
+  <div id="adsContainer" class="ads"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
